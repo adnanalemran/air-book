@@ -14,7 +14,7 @@ const Homepage = () => {
     return (
         <div>
             <NavBar/>
-            {/* <HeroSection/> */}
+          
             <Bannar2/>
             <Featured/>
             <DealsAndOffers/>
