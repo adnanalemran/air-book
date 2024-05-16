@@ -22,6 +22,7 @@ const Homepage = () => {
             <Testimonials/>
             <Travel/>
             <Subscribe/>
+            {/* update for test */}
             <Footer/>
         </div>
     );
